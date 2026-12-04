@@ -789,3 +789,8 @@ FodyWeavers.xsd
 
 # Generated RPM packages.
 *.rpm
+
+*.g1a
+*.G1A
+
+/result*
